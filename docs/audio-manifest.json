@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-11-01T13:35:50+00:00",
+  "generated": "2026-12-02T02:56:07+00:00",
   "episodes": [
     {
       "episode": 1,
@@ -5897,8 +5897,8 @@
       "url": "https://lzoreal.github.io/TMLT/audio/454.mp3",
       "status": 200,
       "size": 71162084,
-      "etag": "\"6ae6e8c3-43dd8e4\"",
-      "last_modified": "Sun, 01 Nov 2026 07:22:43 GMT",
+      "etag": "\"6b0f59a9-43dd8e4\"",
+      "last_modified": "Tue, 01 Dec 2026 23:35:05 GMT",
       "etag_size_matches": true,
       "audio_seconds": 3638.75,
       "plausible_master": true,
@@ -11698,7 +11698,33 @@
       "etag": "\"6ae53bd7-355d024\"",
       "last_modified": "Sat, 31 Oct 2026 00:52:39 GMT",
       "etag_size_matches": true,
-      "audio_seconds": null,
+      "audio_seconds": 3486.82,
+      "plausible_master": true,
+      "sha256": null
+    },
+    {
+      "episode": 901,
+      "file": "901.mp3",
+      "url": "https://www.thisamericanlife.org/sites/default/files/audio/upload/archive/901.mp3",
+      "status": 200,
+      "size": 55697517,
+      "etag": "\"6aee9298-351e06d\"",
+      "last_modified": "Sat, 07 Nov 2026 02:53:12 GMT",
+      "etag_size_matches": true,
+      "audio_seconds": 3450.23,
+      "plausible_master": true,
+      "sha256": null
+    },
+    {
+      "episode": 902,
+      "file": "902.mp3",
+      "url": "https://www.thisamericanlife.org/sites/default/files/audio/upload/archive/902.mp3",
+      "status": 200,
+      "size": 55104114,
+      "etag": "\"6af79c00-348d272\"",
+      "last_modified": "Fri, 13 Nov 2026 23:23:44 GMT",
+      "etag_size_matches": true,
+      "audio_seconds": 3433.74,
       "plausible_master": true,
       "sha256": null
     }
