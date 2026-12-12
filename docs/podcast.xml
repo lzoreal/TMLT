@@ -40,6 +40,30 @@ type="application/rss+xml"/>
 
 <item>
 
+<title>903: The Big Blob of Compute</title>
+
+<link>https://www.thisamericanlife.org/903/the-big-blob-of-compute</link>
+
+<guid isPermaLink="true">https://www.thisamericanlife.org/903/the-big-blob-of-compute</guid>
+
+<description>The secret plan to create a godlike superintelligence lands in a small town in southern Michigan.</description>
+
+<itunes:image href="https://www.thisamericanlife.org/sites/default/files/styles/landscape/public/episodes/images/tal-903-bigblobofcompute-jeffhinchee.jpg?itok=BNJMNV0q"/>
+
+<podcast:image href="https://www.thisamericanlife.org/sites/default/files/styles/landscape/public/episodes/images/tal-903-bigblobofcompute-jeffhinchee.jpg?itok=BNJMNV0q"/>
+
+<pubDate>Fri, 04 Dec 2026 10:42:33 -0500</pubDate>
+
+<enclosure
+url="https://www.thisamericanlife.org/sites/default/files/audio/upload/archive/903.mp3"
+type="audio/mpeg"/>
+
+
+</item>
+
+
+<item>
+
 <title>902: The Missing Minutes</title>
 
 <link>https://www.thisamericanlife.org/902/the-missing-minutes</link>

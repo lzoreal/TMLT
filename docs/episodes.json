@@ -9018,5 +9018,15 @@
     "description": "A woman secretly records a conversation at a hotel bar, hoping to fill a gap in her memory.",
     "image": "https://www.thisamericanlife.org/sites/default/files/styles/large_portrait/public/episodes/images/tal-902-knownunknowns-stephaniefscholz.jpg?itok=rjBcyGjU",
     "resolved_audio": "https://www.thisamericanlife.org/sites/default/files/audio/upload/archive/902.mp3"
+  },
+  "903": {
+    "title": "903: The Big Blob of Compute",
+    "audio": "https://www.thisamericanlife.org/sites/default/files/audio/upload/promos/903.mp3",
+    "archive": "https://www.thisamericanlife.org/sites/default/files/audio/upload/archive/903.mp3",
+    "url": "https://www.thisamericanlife.org/903/the-big-blob-of-compute",
+    "pubDate": "2026-12-04T10:42:33-05:00",
+    "description": "The secret plan to create a godlike superintelligence lands in a small town in southern Michigan.",
+    "image": "https://www.thisamericanlife.org/sites/default/files/styles/landscape/public/episodes/images/tal-903-bigblobofcompute-jeffhinchee.jpg?itok=BNJMNV0q",
+    "resolved_audio": "https://www.thisamericanlife.org/sites/default/files/audio/upload/archive/903.mp3"
   }
 }
