@@ -1,0 +1,778 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:05.640
+<v Zoe Chace>It's This American Life. I'm Zoe Chace, sitting in for Ira Glass.
+
+00:00:05.640 --> 00:00:16.360
+<v Kevin Roose>So, in my hand, I am holding an unpublished document deep from the vault--
+
+00:00:16.360 --> 00:00:17.200
+<v Zoe Chace>Exciting.
+
+00:00:17.200 --> 00:00:19.000
+<v Kevin Roose>--of AI secrets.
+
+00:00:19.000 --> 00:00:31.320
+<v Zoe Chace>Kevin Roose, tech reporter, formerly at The New York Times, now co-hosting the podcast Machine Gods, with the answer to a question I've been wondering about recently. The answer is in this document.
+
+00:00:31.320 --> 00:00:33.560
+<v Zoe Chace>How did you get ahold of the thing?
+
+00:00:33.560 --> 00:00:37.220
+<v Kevin Roose>I found it in a trash can outside the OpenAI headquarters.
+
+00:00:37.220 --> 00:00:38.100
+<v Zoe Chace>You're a good reporter.
+
+00:00:38.100 --> 00:01:21.970
+<v Kevin Roose>I was sent this by several people because I was sort of curious to know, how did this all get started, this era of racing to build these data centers? It's like, what was the idea or the insight that kicked this all off? We have never had this much urgency behind a major infrastructure project before. I mean, the national highway system got built over a 20- or 30-year period. We are doing this all in, like, 18 months. You know? And it's many times bigger than the federal highway system, in terms of the dollar amounts.
+
+00:01:21.970 --> 00:01:46.930
+<v Zoe Chace>OK, so the document that Kevin got his hands on, it's from 2017, before any of the modern chatbots came out. And it's written by a rather remarkable person, a recently famous person, Dario Amodei. Kevin tells this story in his new book, The AGI Chronicles. Today, Dario is the head of Anthropic. Just nine years ago, there was no Anthropic, and Dario worked at OpenAI.
+
+00:01:46.930 --> 00:02:08.770
+<v Zoe Chace>And just to set the stage, back then, nine years ago, things were quite different from how they are now. It wasn't at all clear that large language models were going to work. OpenAI was trying lots of different things, spreading its bets. They had teams that were training computers to learn to play a video game and learn to solve a Rubik's cube.
+
+00:02:08.770 --> 00:02:57.700
+<v Kevin Roose>And when Dario Amodei gets to OpenAI, he basically looks at all this research that's going on in these fragmented areas. And he says, I think you guys are going about this the wrong way. He says, instead of trying to train different kinds of AI systems for different tasks, maybe the right way to think about this is that you just want to assemble a very large mass of computational capacity, a big blob of compute. He says-- I'll just read from this here-- "My picture of the situation is what I call the 'big blob of compute hypothesis.' It says that creating--"
+
+00:02:57.700 --> 00:03:29.500
+<v Zoe Chace>That is, in fact, the name of the paper-- "The Big Blob of Compute Hypothesis." He says if you want to make something intelligent, generally intelligent so it can learn anything, answer any sort of question, you may only need a few ingredients. You need a lot of data to train it on. You need a way to train it. But the key part is, you need a massive amount of computational capacity. You just really, really need chips. That's the big blob of compute.
+
+00:03:29.500 --> 00:03:57.910
+<v Zoe Chace>This was just an idea, Kevin says, based on vibes and intuition. It was untested. So they test it. They'd built GPT1. Now they build GPT2 in larger and larger sizes. And it is very clear that yes, this is it. The bigger you make it, the bigger the blob of compute, the more chips-- whoa-- the better, much more intelligent it gets. And Dario's like, it's really working.
+
+00:03:57.910 --> 00:04:33.390
+<v Kevin Roose>And there's this great moment where he pulls a colleague into a conference room at OpenAI, and he gets a dry erase marker for the whiteboard. And he just starts drawing graphs and equations, like in a kind of manic frenzy of excitement. And he starts explaining to his colleague that they have figured out this key to intelligence, which is that it is all about scale, that you can just increase the scale of compute, the amount of compute, the amount of data--
+
+00:04:33.390 --> 00:04:34.950
+<v Zoe Chace>Just make it bigger.
+
+00:04:34.950 --> 00:05:08.990
+<v Kevin Roose>Just make it bigger. Stop doing all of your fancy research tricks and building your complicated algorithms. Just make the damn thing bigger, and it will be better. And this sort of experience makes him think it might not be that far away. It might only be a small number of years away when the amount of compute, the size of the models, the amount of data is big enough to create an AI system that is smarter than us.
+
+00:05:08.990 --> 00:05:47.510
+<v Zoe Chace>That scares him. Dario's worried this simple recipe might get into the wrong hands. One of Dario's favorite books is The Making of the Atomic Bomb. He thought of himself like the physicist Leo Szilard, who, back in the '30s, had this idea for a nuclear chain reaction, which once that idea is out there, once the thought has been thought, people will be like, oh, OK, so you can make an atomic bomb. Szilard was so freaked out, he famously got the British military to keep it a secret. And as Dario Amodei writes another paper with more details about the big blob idea, that's his instinct, also.
+
+00:05:47.510 --> 00:06:27.160
+<v Kevin Roose>So there's this one paper that Dario is so paranoid about this getting out that he puts it inside a fake binder. So it's like, if you can imagine a binder where there are hundreds of pages of boring philosophy papers, and then in the middle, unmarked, is this little document that is the secret. And he puts a false cover on it, and he distributes it to members of his team so that if they ever leave it in a cab or at a coffee shop, and someone just picks it up and starts reading, they don't get the nuclear secret. They just think, oh, this is a bunch of boring philosophy papers.
+
+00:06:27.160 --> 00:06:59.810
+<v Zoe Chace>Other people also figured this out, as Dario knew they would, that if you wanted your AI model to be smarter, the secret was, it was not that hard. You kind of just needed a big blob of compute. And that's how the race started. Dario left OpenAI, starts Anthropic because he doesn't think the other AI companies will handle this dangerous technology responsibly. The race kicks off between him, his old colleagues at OpenAI, Google, Meta, Elon Musk, and let's not forget the People's Republic of China.
+
+00:06:59.810 --> 00:07:31.770
+<v Zoe Chace>And so data centers-- data centers in Ohio and Texas and Georgia and Michigan and Virginia, so many states, which is where this plan ran into an obstacle, which is actual humans, on zoning boards and planning boards, downtown development boards in these little towns very far away from California. The companies seem caught off guard by this very human chaos that the blobs of compute are wreaking in these areas.
+
+00:07:31.770 --> 00:07:57.530
+<v Kevin Roose>It is not just that they were caught off guard. I think it is that they have never actually explained why they are building the data centers. I think if you ask them, why are you building this stuff? they'll say, oh, we think the benefits of this technology are so incredible, and we just think there's so much value to be unlocked here and so much improvement to be had.
+
+00:07:57.530 --> 00:08:30.120
+<v Kevin Roose>The real reason is that they are racing to the singularity. They are racing to this point where AI becomes smarter than humans and becomes capable of improving itself indefinitely. That is the real reason. But that is not one that they are willing to say out loud because it sounds crazy. No one wants to show up at city council and support that.
+
+00:08:30.120 --> 00:08:47.330
+<v Zoe Chace>Today on the show, we go to one small city in Michigan where the big blob is rolling into town. You know, I think with all this AI stuff happening around us right now, most of us are living with this vague feeling of churn. Something big is changing.
+
+00:08:47.330 --> 00:09:30.660
+<v Zoe Chace>But for the people in this town, it's not some hazy vision of a godlike superintelligence in the future. It's a building coming to their neighborhood. It's having an impact, and it's having an impact now. Neighbors are fighting neighbors. People are trying to recall the mayor. They are boycotting the local ice cream store, even during the weeks that the red cinnamon flavor is available. But can they stop the big blob? America, stay with us.
+
+00:09:30.660 --> 00:09:53.030
+<v Zoe Chace>It's This American Life. So right now, all over the country, you have this situation. Dario and Anthropic and the rest of the AI companies and their various subcontractors and investors are spreading out to small towns everywhere, building the big blob of compute. And the people of these towns, as you may have heard, they don't like it.
+
+00:09:53.030 --> 00:10:40.950
+<v Zoe Chace>The whole thing kind of reminds me of the book Gulliver's Travels. There's this picture on the cover of my copy, the famous image. Gulliver's this enormous guy, a giant, who's waking up, and he's strapped to the ground by all these tiny strings and all these tiny people. The Lilliputians are crawling all over him with little ladders and hammers and bows and arrows and stuff. And Gulliver the giant can't move. He's stuck. And the Lilliputians are trying to band together and hold him down, not unlike our Lilliputians here in America around the data centers, kind of a new group in American politics, post-COVID lockdown, post-MAGA, post-Biden-Harris fiasco, a mix of frustrated Democrats and Republicans who, for once, want the exact same thing.
+
+00:10:40.950 --> 00:10:50.870
+<v Zoe Chace>I wanted to see it for myself, this new something that sprang up around the country this year. That's how I ended up in Tamara Bauer's car in Mason, Michigan.
+
+00:10:50.870 --> 00:10:52.810
+<v Zoe Chace>Oh, what do you have in the back here?
+
+00:10:52.810 --> 00:11:01.070
+<v Tamara Bauer>Well, these are my signs. So I never had political signs in front of my office before, but I've got these things in front of my office and these things. And--
+
+00:11:01.070 --> 00:11:02.390
+<v Zoe Chace>Can you tell me what they say, just for radio?
+
+00:11:02.390 --> 00:11:06.750
+<v Tamara Bauer>So that is "No Data Center in Mason."
+
+00:11:06.750 --> 00:11:18.710
+<v Zoe Chace>Tamara Bauer is a dentist in town, an occasional Republican voter. Like a lot of people who are working to fight the data centers, she's never been an activist or an organizer. She is now.
+
+00:11:18.710 --> 00:11:47.440
+<v Zoe Chace>This is just before the midterm elections, and Tamara's part of a group that's been circulating recall petitions against her city council, trying to get rid of everyone they can who they feel supports this data center that might be coming to town. We start driving out to this enormous farm where she thinks the data center is going to go. It's owned by the Hall family, Pete and Mike Hall. Over a year ago now, it seems these Hall cousins entered into some pending agreement with a developer out of Ohio.
+
+00:11:47.440 --> 00:11:50.020
+<v Tamara Bauer>So the Hall farm begins right here.
+
+00:11:50.020 --> 00:11:50.520
+<v Zoe Chace>Oh, OK.
+
+00:11:50.480 --> 00:12:02.200
+<v Tamara Bauer>All right. So this is from that corner, all the way out. So I'm going to keep showing you here. So that's part of the original Hall farm.
+
+00:12:02.200 --> 00:12:06.300
+<v Zoe Chace>Very picturesque, like a real farm you would see in a kid's book.
+
+00:12:06.300 --> 00:12:07.680
+<v Tamara Bauer>Yes.
+
+00:12:07.680 --> 00:12:08.900
+<v Zoe Chace>Corn fields and--
+
+00:12:08.900 --> 00:12:09.400
+<v Tamara Bauer>Uh-huh.
+
+00:12:09.320 --> 00:12:12.520
+<v Zoe Chace>It's actually soybeans. I am sorry and mortified.
+
+00:12:12.520 --> 00:12:25.360
+<v Tamara Bauer>So the problem is, we're hearing about 400 acres, but other people have contracts. They've been approached and offers--
+
+00:12:25.360 --> 00:12:39.080
+<v Zoe Chace>As a dentist in town, Tamara hears a lot about what's going on, a hairdresser's worth of gossip, and fears. People come to her worried about stuff they've heard, like as massive as this farm is, it's only the beginning.
+
+00:12:39.080 --> 00:12:42.100
+<v Tamara Bauer>So this is the end of the Hall farm right here.
+
+00:12:42.100 --> 00:12:42.600
+<v Zoe Chace>Wow.
+
+00:12:42.480 --> 00:12:44.310
+<v Tamara Bauer>And I'm going to show you how deep it goes.
+
+00:12:44.310 --> 00:12:45.530
+<v Zoe Chace>OK.
+
+00:12:45.530 --> 00:13:08.090
+<v Zoe Chace>It takes, like, 15 to 20 minutes to drive around this whole rectangle of soybeans. And oh, look, there is some corn. Tamara is worried about the water use, the electricity rates, the noise. But her biggest thing is, people may be losing their homes. She has patients who've cried in her dental chair, who live right next door to this farm. They're scared they're going to be forced out.
+
+00:13:08.090 --> 00:13:15.290
+<v Tamara Bauer>My concern is once that Hall farm is annexed, if this goes through, it's like dominoes. It's all going to fall.
+
+00:13:15.290 --> 00:13:41.510
+<v Zoe Chace>It's hard for her to imagine a building this big and how much it would change things. So she did something I learned people do when a data center might be coming to their town. They go and travel, and they look at this one or that one. And it becomes their nightmare or fantasy of what can happen when they're built. Tamara has family in the middle of Indiana, so she's driven around the data center construction site there a few times.
+
+00:13:41.510 --> 00:14:13.250
+<v Tamara Bauer>Lebanon, Indiana. It's just like Mason. You drive west out of town, little two-lane road. It used to be farms on both sides. As far back as you can see depth-wise, it's now bulldozers and cranes. I thought it was a 2 and 1/2 mile distance. And when I clocked it the other day, it was 4 miles. If you go south a mile from that main road, every house is empty now.
+
+00:14:13.250 --> 00:14:48.940
+<v Zoe Chace>Now, someone who the data center opponents hoped would lose her job after the election was actually Tamara's neighbor. She lives right across the street-- the city manager, Deb Stuart. When I visited, this Deb Stuart had recently put up two posts on LinkedIn that were making the rounds in Mason social networks. One of them was, "You know you're a city manager when--" about working late nights. Another one was called, "Is being a city manager good for your marriage?" The strong implication was no, it was not. Tamara hadn't seen it, so I pulled it up on my phone.
+
+00:14:48.940 --> 00:14:50.200
+<v Zoe Chace>Did you see that one?
+
+00:14:50.200 --> 00:14:52.700
+<v Tamara Bauer>I heard about it. I didn't read it. [LAUGHS]
+
+00:14:52.700 --> 00:14:58.840
+<v Zoe Chace>I'll show it to you. It just kind shows the pressure she's been under.
+
+00:14:58.840 --> 00:15:05.340
+<v Tamara Bauer>Ha, making decisions that your neighbor may not agree with. [LAUGHS] I think that's referring to me.
+
+00:15:05.340 --> 00:15:06.600
+<v Zoe Chace>I think that might be you.
+
+00:15:06.600 --> 00:15:08.020
+<v Tamara Bauer>Yes.
+
+00:15:08.020 --> 00:15:31.300
+<v Zoe Chace>They run into each other most often these days at city council meetings. They used to lawn wave. They no longer lawn wave. It's all very personal. One of the city councilmen runs an ice cream shop people are boycotting. The mayor told me he went through signatures of people who signed the petition to recall him. And he was like, wow. I went to high school with these people.
+
+00:15:31.300 --> 00:15:56.850
+<v Zoe Chace>So how did this begin? Dario Amodei writes his paper in 2017, starts his company in San Francisco to build his own big blob in 2021. The big blob race heats up dramatically in 2024. When exactly did the race arrive here in rural Michigan? To find out, I went to talk to the neighbor across the street, Deb Stuart, city manager, in her office at City Hall.
+
+00:15:56.850 --> 00:15:57.350
+<v Deb Stuart>Hi there.
+
+00:15:57.350 --> 00:15:57.850
+<v Zoe Chace>Hi.
+
+00:15:57.750 --> 00:15:59.330
+<v Deb Stuart>How are you?
+
+00:15:59.330 --> 00:16:00.290
+<v Zoe Chace>I'm good.
+
+00:16:00.290 --> 00:16:09.110
+<v Zoe Chace>It's a great time to be in Michigan, she says. Is it? I say, thinking about all the people wanting to run her out of office. Well, it's beautiful, she says.
+
+00:16:09.110 --> 00:16:09.610
+<v Zoe Chace>Oh.
+
+00:16:09.390 --> 00:16:11.030
+<v Deb Stuart>It's beautiful-- the temperature, the--
+
+00:16:11.030 --> 00:16:17.690
+<v Zoe Chace>Oh, right, right. Totally, I say. And it is. You can see the leaves changing right outside her window.
+
+00:16:17.690 --> 00:16:18.950
+<v Deb Stuart>This is my favorite time of year.
+
+00:16:18.950 --> 00:16:20.030
+<v Zoe Chace>Me, too.
+
+00:16:20.030 --> 00:16:30.070
+<v Zoe Chace>Anyway, the data centers that are supposed to destroy all this pastorality, Deb says they did not arrive with a chorus of trumpets. Kind of the opposite.
+
+00:16:30.070 --> 00:16:44.530
+<v Deb Stuart>So in the fall of-- would have been 2024, we got an inquiry about whether we could provide utilities to the west side of this-- outside of the west side of the city. We're doing some due diligence on a site.
+
+00:16:44.530 --> 00:16:48.950
+<v Zoe Chace>She had no idea what it was for, the utilities request, what kind of building.
+
+00:16:48.950 --> 00:17:03.590
+<v Deb Stuart>And there were some questions about what is our total capacity of our water, what is our total capacity of our wastewater treatment? We've done investments in those, so that's all information we've shared many times. And we didn't really hear anything for a while.
+
+00:17:03.590 --> 00:17:06.750
+<v Zoe Chace>Anything seem interesting about that call?
+
+00:17:06.750 --> 00:17:07.310
+<v Deb Stuart>No.
+
+00:17:07.310 --> 00:17:09.470
+<v Zoe Chace>OK. [LAUGHS] No.
+
+00:17:09.470 --> 00:17:14.190
+<v Deb Stuart>No, because, actually, coming from an economic development side, these are very common calls.
+
+00:17:14.190 --> 00:17:38.020
+<v Zoe Chace>At the time this was happening, two years ago, fall of 2024, the state was working on a bill to try to attract data centers. States were trying to compete for the big blob at this point. Michigan ended up offering tax breaks to any company willing to invest $250 million or more in the state. But word hadn't necessarily trickled down to all the cities and townships.
+
+00:17:38.020 --> 00:18:01.680
+<v Deb Stuart>Data centers weren't even on our radar. And so it was actually our energy provider who said, I think this is a data center. And we're like, OK, well, we have data centers. That doesn't seem shocking to us. And they're like, no, we think it's a big data center. And we're like, oh, OK. So again, still not really understanding.
+
+00:18:01.680 --> 00:18:25.040
+<v Zoe Chace>They had data centers in Michigan, of course, for decades that were just like the internet-- storing your photos, streaming, online shopping-- buildings with servers in them that looked and seemed like any other storage warehouse. So they started researching, is this basically another warehouse? Oh, it's more than a warehouse. It's a little different from a warehouse. Well, what is this?
+
+00:18:25.040 --> 00:18:31.640
+<v Deb Stuart>And to be honest, it scared us because we started hearing horror stories about data centers.
+
+00:18:31.640 --> 00:18:42.770
+<v Zoe Chace>Hyperscale data centers, the kinds used to train the new AI models. These were just so much bigger. They needed a ton of energy to operate. There were things that were new.
+
+00:18:42.770 --> 00:18:54.570
+<v Deb Stuart>I remember one where it was talking about how the data center contaminated the water. I remember seeing one where the data center was causing such air pollution that it was causing cancer.
+
+00:18:54.570 --> 00:19:22.530
+<v Zoe Chace>There were famous examples of things going badly. One data center in Memphis, called Colossus 2, operated by Elon Musk's company xAI, had become this evil villain in this world. It had been using methane gas turbines for power without environmental permits. People worried the emissions could cause cancer. The turbines were also really loud. The bad water story was from a data center in Oregon that had maybe contaminated the groundwater.
+
+00:19:22.530 --> 00:19:54.530
+<v Zoe Chace>But Deb says there are a lot of fears whenever new economic development trends start coming, when battery plants came to Michigan, when solar came to Michigan. And at this point, it wasn't even really clear if anything was coming to Mason. All Deb knew was the kinds of developers who work with these new data centers were sniffing around, asking about electricity and water, nothing else. Nothing concrete. No site proposal. Deb figures, makes sense to prepare in case this gets real.
+
+00:19:54.530 --> 00:20:33.980
+<v Zoe Chace>So she and her staff are calling around. Deb also heard some good things about the data centers, namely this. The city manager is the one who manages the budget. One town is like, you're so lucky. This could bring in an astronomical amount of tax revenue, a historic amount. And if you set up the zoning right beforehand, meaning have in place what you want for your city before a proposal is actually on the table, you can protect your city to deal with water and noise, lights. Whatever people are worried about, you're ahead of the game. And so that's how she's thinking about this. Let's get Mason ahead of the game.
+
+00:20:33.980 --> 00:21:00.980
+<v Zoe Chace>Deb's an optimist. In the same way that her neighbor, Tamara, could not wrap her head around a huge building sitting in the middle of a field of soybeans, Deb couldn't picture this development being that much different from other economic developments. Like, OK, they will only share a ballpark amount of potential water usage. They're very tight-lipped. But the ballpark wasn't scary. It was an amount of water that a normal industrial customer would use.
+
+00:21:00.980 --> 00:21:33.310
+<v Zoe Chace>But then, in the fall of last year, this thing happened in a neighboring city, Howell. Some developer had approached Howell with a site plan for a data center, and the public meetings were exploding. They were rescheduling into the high school auditorium because so many people wanted to be there. The police were getting called. And the police department in Mason was hearing about the police department in Howell being overwhelmed. So the Mason people invited the Howell city council people for coffee at a downtown cafe in Mason to find out more.
+
+00:21:33.310 --> 00:21:40.770
+<v Zoe Chace>Did they come in all battered and shirts torn and one shoe on and hobbling in?
+
+00:21:40.770 --> 00:22:01.350
+<v Deb Stuart>You can tell. And now I can relate. They came in exhausted, like just worn out from-- and surprised by the reaction they were having. And their advice to us was, to be honest at the time, this gets out of hand very quickly, and it's really hard to manage.
+
+00:22:01.350 --> 00:22:37.710
+<v Zoe Chace>The fact of the matter was, if a data center wanted to come, they couldn't just say no. If someone buys a piece of land from a private citizen, they do have a right to do stuff with that land. Deb told the Howell people their plan for Mason. We're going to write a zoning ordinance that will set up clear rules and protect us before we have a formal proposal from some data center. And then we're going to invite the public and have these open houses and meetings and talk about how we want it to be. Everyone will have a chance to make suggestions. And the Howell people were like, OK.
+
+00:22:37.710 --> 00:22:54.230
+<v Deb Stuart>I definitely got the feeling that they felt like, that could work, but it might not work. It was one of those, like, we didn't do that, so maybe it would have had a different effect.
+
+00:22:54.230 --> 00:22:58.350
+<v Zoe Chace>But there's nothing you can really do to stop the coming storm.
+
+00:22:58.350 --> 00:22:58.870
+<v Deb Stuart>Right.
+
+00:22:58.870 --> 00:23:07.830
+<v Zoe Chace>One person had already stepped down, they told her. People are quitting over this. They can't handle it. And Deb was like, what? That's weird to me.
+
+00:23:07.830 --> 00:23:09.510
+<v Zoe Chace>Did you feel at all scared?
+
+00:23:09.510 --> 00:23:36.080
+<v Deb Stuart>No. I felt like, I-- this might make me a little emotional. I felt like Mason is different. I felt like our folks really trust us. And I was really looking forward to the conversations. [LAUGHS] And--
+
+00:23:36.080 --> 00:23:38.320
+<v Zoe Chace>Why is it making you emotional?
+
+00:23:38.320 --> 00:23:54.960
+<v Deb Stuart>Because I really felt that way. And not only did I feel that way, but when people warned me that it might not go that way, I argued with them and said, I just don't think that's how it's going to go here.
+
+00:23:54.960 --> 00:23:57.260
+<v Zoe Chace>You were excited to talk to them about zoning.
+
+00:23:57.260 --> 00:23:57.760
+<v Deb Stuart>I was.
+
+00:23:57.480 --> 00:24:00.420
+<v Zoe Chace>But now that's making you cry a little bit to think about that.
+
+00:24:00.420 --> 00:24:16.280
+<v Deb Stuart>Yes, because people told me, it will not go that way. And I kept saying, well, you don't get Mason.
+
+00:24:16.280 --> 00:24:52.050
+<v Zoe Chace>Deb, as the city manager, and the mayor and others work on the new zoning ordinance. Meanwhile, the developer is moving forward and locking down land contracts. Deb and the mayor get increasingly worried that a site plan will get submitted before they have these new rules in place for it. If a formal plan comes to the council, Deb says, they'll be stuck with whatever old rules exist for, like, a warehouse, and they won't be able to regulate this new thing at all. So they're moving quickly. They come up with a draft ordinance, figure the community can come up with amendments and suggestions if there's other stuff they want in place.
+
+00:24:52.050 --> 00:25:10.490
+<v Deb Stuart>We had some open houses that maybe had 5, 10 people at them. We actually had really good conversations. I was proud of ourselves in that when things came up, we literally were checking them off. Like, yep, we can address that. Yep, we can address that. In the next version, it had those things addressed.
+
+00:25:10.490 --> 00:25:32.090
+<v Zoe Chace>Then comes the moment to present the new ordinance to the planning commission. And wow, there are a lot of people at this meeting. It's standing room only. Word seems to have gotten out. The vibe is not warm. There's a palpable murmuring of discontent. The head of the planning commission kicks it off by sounding almost threatening.
+
+00:25:32.090 --> 00:25:50.250
+<v John Sabbadin>I want this to be a really good meeting. I want a lot of good input. I want to hear what's best for the city of Mason. I will not accept any disrespectful comments to the commissioners or any staff members, anything like that.
+
+00:25:50.250 --> 00:26:03.090
+<v Zoe Chace>He invites the mayor, Russ Whipple, up to speak about the proposed ordinance the city's been working on. Whipple is born and raised in Mason. Maybe sensing the tension in the room, he begins with some context.
+
+00:26:03.090 --> 00:26:14.650
+<v Russ Whipple>This all started back about a year ago. The state legislature approved an act that created tax incentives for what they called as enterprise data centers.
+
+00:26:14.650 --> 00:26:24.460
+<v Zoe Chace>Like, this didn't come from us. Then he sidles up to why they're all gathered there-- the ordinance, which now suddenly seems like it might be a problem.
+
+00:26:24.460 --> 00:26:42.900
+<v Russ Whipple>One of the things that we've decided to do was, because of the issues that people were having, is we noticed that almost all of them, if not all of them, nobody had an ordinance that was dealing with the specific characteristics of a data center, especially the stuff that people are the most concerned about.
+
+00:26:42.900 --> 00:27:15.420
+<v Zoe Chace>So they've done a bunch of research, he says, like he and some of the other city council members drove over to New Albany, Ohio, to see how they handled their data centers. And a lot of this ordinance is based on what they're doing down there in Ohio, because they've been so successful at mitigating a lot of issues, he says. One part of it would require the building be set back 150 feet from the road, with berms and restrictions on lighting and noise and water. They'd have to pay for every gallon of water they use.
+
+00:27:15.420 --> 00:27:22.750
+<v Russ Whipple>And these standards are by far the most restrictive in the city. In fact, I would say, they're the most restrictive standards in an ordinance in the state of Michigan.
+
+00:27:22.750 --> 00:27:37.390
+<v Zoe Chace>He doesn't know it, but every part this preamble, which is designed to appeal to people's reasonableness, is going to enrage them. Eventually, he backs away from the podium, and then it's time for public comment. This woman, Susan, steps up.
+
+00:27:37.390 --> 00:28:01.430
+<v Susan Elliott>I'm nervous to be up here, but it's important to be up here. I don't understand why we would consider trying to zone something that everywhere else is actively fighting. They are shooting bids all over our state, hunting for a community that is ill-informed and uninvolved. This shows you, we're not that community.
+
+00:28:01.430 --> 00:28:23.110
+<v Zoe Chace>The woman sweeps her hand to indicate the huge audience of a planning commission meeting. Her hand is shaking a little. Deb and the mayor's whole thing of, like, look how on top of it we are, is not landing. Instead, people feel like they're being sold out. That for some reason, the mayor and Deb are collaborating with some data center developer against them.
+
+00:28:23.110 --> 00:28:42.870
+<v Susan Elliott>So you have a choice, and it is to actually watch out for your neighbors who actually know you, live with you, and have a community with you, or you can bend over backwards to make somebody happy that doesn't care one squat about you. We are just something that they need.
+
+00:28:42.870 --> 00:28:48.950
+<v Zoe Chace>It is just a howl of betrayal and miscommunication from all kinds of people.
+
+00:28:48.950 --> 00:28:54.390
+<v Colleen>I'm begging you to please listen. We do not want them.
+
+00:28:54.390 --> 00:29:05.150
+<v Zoe Chace>People feel lied to. All this was going on all year, and you never told us? You went down to Ohio to fraternize with data center developers?
+
+00:29:05.150 --> 00:29:20.640
+<v Colleen>I had asked if there was any interest. I was told at a previous-- the open house that you hadn't been approached. But yet, now, I just find out from the mayor, you've already went on a field trip.
+
+00:29:20.640 --> 00:29:53.280
+<v Zoe Chace>If I had to point to a place where this woman and most of the crowd see things differently than the mayor and Deb, it's that the mayor and Deb can totally picture a data center being built in Mason. It doesn't freak them out. No one else in the room seems to be with them on that. And the ordinance they're presenting to restrict and govern any possible data centers, people were hearing it like the ordinance itself was an invitation, like a map. Here's how to operate here. They heard it as a red carpet, literally.
+
+00:29:53.280 --> 00:29:56.680
+<v Resident 1>I don't think that we need to roll out the red carpet.
+
+00:29:56.680 --> 00:29:59.840
+<v Resident 2>I say, let's not invite them to come here.
+
+00:29:59.840 --> 00:30:07.820
+<v Zoe Chace>What's totally lost in this conversation is the fact that a data center could set up shop in Mason, regardless of a new ordinance or not.
+
+00:30:07.820 --> 00:30:10.800
+<v Resident 3>Mayor Whipple, you talk about the ordinances.
+
+00:30:10.800 --> 00:30:14.360
+<v Zoe Chace>Yes, he's from Sydney, but he lives here, and he works with the Scouts.
+
+00:30:14.360 --> 00:30:20.490
+<v Resident 3>Why not make one that is so unpalatable for them to even want to come here?
+
+00:30:20.490 --> 00:30:21.690
+<v Resident 3>[APPLAUSE]
+
+00:30:21.690 --> 00:30:23.330
+<v Resident 3>Why are we even--
+
+00:30:23.330 --> 00:30:26.090
+<v Resident 3>[CHEERING]
+
+00:30:26.090 --> 00:30:43.110
+<v Resident 3>Why are we sitting there going, oh, you can do it, and this and that? Why not make it, well, you've got to have 45 acres between here and there? They're not going to be in the city then. It's super, super simple. Make it really hard for them to come here. Support the people that vote you in.
+
+00:30:43.110 --> 00:30:45.530
+<v Resident 3>[APPLAUSE]
+
+00:30:45.530 --> 00:30:55.610
+<v Resident 4>So make them so restrictive. Make it, yes, you can build a data center here, but you can't use any water. None. And that makes it so they can't come.
+
+00:30:55.610 --> 00:31:09.490
+<v Zoe Chace>This could just be how much I've watched town meetings over different issues. There's a way people speak. People give these little speeches where they talk how they'd never talk in real life. It sounds like a scene from Our Town or something.
+
+00:31:09.490 --> 00:31:47.530
+<v Resident 5>With due respect, Mr. Mayor, and a complete honesty, I do not care if the tax base here is improved, or we become a darling for the governor or the tech industry. My wife and I choose to live on our farm here to remove ourselves from the city and its trappings. And I think everyone here that has spoken previously has the same sentiments. Go ahead and pass it. But don't invite them by preparing the ground with what seems to be sort of an under-the-table invitation.
+
+00:31:47.530 --> 00:32:09.230
+<v Zoe Chace>There are even people from out of town here on this opening day-- veterans of other data center wars come to warn everybody, you still have a chance. One guy says he's from 1776 Boulevard. He's a patriot. The mayor's bald head is a little pink and sweaty at this point. He wants to say a few things. He is immediately defensive.
+
+00:32:09.230 --> 00:32:40.560
+<v Russ Whipple>I'm just going to reiterate, you're not approving a data center tonight. You're approving standards in case one comes in. There are a number of things that I just wanted to clarify. There's no under-the-table invitation. We have had contact-- city staff has had contact with people in the industry. But that started when they came to town and said, hey, what's your water capacity? And we get those inquiries from people all the time.
+
+00:32:40.560 --> 00:33:08.280
+<v Russ Whipple>And it's pretty fascinating to me-- planning commission, I don't know how many of you have-- how long you've lived here. But it was 30 years ago that south of Kipp Road was all farm fields-- or fields, just open fields. Then a little thing called Kent Feeds came in, efficiency productions. It led to SSAB Steel. It led to Michigan Packaging. It led to Meijer, OK? 30 years ago.
+
+00:33:08.280 --> 00:33:33.230
+<v Russ Whipple>I guess, I don't understand this complete revulsion for growth. The reason that data centers are considered something to at least be prepared for-- and that's what we're trying to do here-- is they do pay a lot of taxes. And they do not generate a lot of employees.
+
+00:33:33.230 --> 00:33:39.070
+<v Zoe Chace>In other words, it's not a whole bunch of new people coming to town who will need housing and services.
+
+00:33:39.070 --> 00:33:44.310
+<v Russ Whipple>They're what our master plan calls a high-value, low-impact use.
+
+00:33:44.310 --> 00:34:02.070
+<v Zoe Chace>This is unconvincing. In any case, the mayor goes on, we can't say no. It's illegal. There's something called exclusionary zoning here in Michigan. You can't write standards that are so specific that it seems like it's discriminating against one particular development in particular.
+
+00:34:02.070 --> 00:34:25.390
+<v Russ Whipple>We're not allowed to do that. We can't outlaw use, even indirectly. We can't do it. And our standards have to be reasonable. I heard the term used tonight-- they can't be arbitrary and capricious. They have to be reasonable. And they have to be something that a reasonable person who is doing development would accept.
+
+00:34:25.390 --> 00:34:34.030
+<v Zoe Chace>He's getting heated. We're not on the take. What you're asking for is illegal. And all your worries about your personal danger are ridiculous.
+
+00:34:34.030 --> 00:34:50.170
+<v Russ Whipple>So let's just be honest. I'm being transparent. The concepts of forever chemicals, diesel particulates, all of these things are very tightly regulated already by the state of Michigan and the federal government.
+
+00:34:50.170 --> 00:34:51.590
+<v Russ Whipple>[MURMURING]
+
+00:34:51.590 --> 00:35:11.680
+<v Russ Whipple>I implore you to just read the ordinance. This is about creating standards. We're not inviting anyone. They're already invited, OK? The state invited them. We didn't invite anybody. They're already invited.
+
+00:35:11.680 --> 00:35:43.160
+<v Zoe Chace>So this was the reaction to the zoning ordinance that the mayor was so proud of, that Deb, the city manager, was so hopeful about. But they weren't just going to throw it out. They were like, you want changes? Let's make changes. So people start proposing suggestions, like the suggestion everyone resign. How that plays out and whether being a city manager is, in fact, good for your marriage-- that's in a minute from Chicago Public Radio, when our program continues.
+
+00:35:43.160 --> 00:35:43.660
+<v Zoe Chace>It's This American Life, I'm Zoe Chace sitting for Ira Glass. Our show today, "The Big Blob of Compute," about what happened when the Silicon Valley plan to build a godlike super-intelligence showed up in a small city in Michigan. So, Deb the city manager in the city of Mason, Michigan is racing the clock. They have to pass their ordinance about data centers before they get any formal site proposal in from any developer. If they try to put in new rules after, they believe they could be sued. And so at the beginning of this year, people sent in over a hundred different suggestions for the ordinance that Deb and the Mayor had created. And Deb went through them and was like okay, some of these we just can't do.
+
+00:35:43.530 --> 00:35:45.000
+<v Deb Stuart>I mean, one of them was they can't locate within five miles of a daycare. It's not based on any factual information. And Mason is 5 square miles.
+
+00:35:45.000 --> 00:35:58.680
+<v Deb Stuart>So, I mean, these are the things where these were legitimate amendments that they proposed that we're responding to and saying, that's not legal.
+
+00:35:58.680 --> 00:36:04.480
+<v Zoe Chace>She says, for so many suggestions that came in, she'd call experts around the state.
+
+00:36:04.480 --> 00:36:28.250
+<v Deb Stuart>Is there any way that you know of how to do this in Michigan? Is there any way-- and when we would get feedback of, no, you can't do it, then we'd come to the meeting, and they'd be like, well, you didn't listen to our comment. And I'm thinking, I spent a half hour trying to find a way to make your comment feasible. And I don't know what else to do.
+
+00:36:28.250 --> 00:36:45.190
+<v Zoe Chace>They did end up making more than 25 amendments to the thing, based on public comment. One of them, for example, was about backup generators. Generators could only be used in an emergency, first of all. The amendment added they also had to meet the strongest of federal emissions standards.
+
+00:36:45.190 --> 00:36:54.170
+<v Deb Stuart>And so I was, at that time, very hopeful of, if people saw that we really looked into this issue, but they didn't trust that we did.
+
+00:36:54.170 --> 00:37:24.690
+<v Zoe Chace>One big reason they didn't trust was that when a lot of these amendments came up in the city council, Deb and the other city council members who voted against them didn't say, no, no, we looked into that. Here's a whole explanation for why it's not legal. They were just like, no. So to the public, it looked like they weren't being taken seriously at all. Deb's answer to that is, we released so many documents that explained our reasoning behind every single choice that we made during this whole thing.
+
+00:37:24.690 --> 00:38:04.050
+<v Zoe Chace>Because this is America, because this is 2026, everyone had theories as for what was really going on. And a huge reason for that was that people felt important things had been kept secret from them for a year or more. A short list-- the mayor's, quote unquote, "little boys' trip" to New Albany, Ohio, where he and two other city council members looked at a data center and were toured around by the self-same developer who was making a request for utilities in Mason. Before and after that trip, Deb was in touch with city management in New Albany with questions about their data centers.
+
+00:38:04.050 --> 00:38:39.840
+<v Zoe Chace>Someone FOIA'd the county drain commissioner and found out that Deb had connected the developer to the county drain commissioner about whether or not a drain would have to be moved in the case of a development. The mayor and Pete Hall, the guy selling his farm, they are drinking buddies and grew up together. Mayor Whipple's parents have land across the street from that Hall farm and maybe want to sell. The mayor and Deb say they haven't been hiding anything from the public. The mayor and Pete do indeed drink together. His parents do have land across the street, but that has nothing to do with any of this.
+
+00:38:39.840 --> 00:38:41.700
+<v Zoe Chace>[APPLAUSE]
+
+00:38:41.700 --> 00:38:55.680
+<v Zoe Chace>The city council meetings, which happened every other Monday, they kind of went like that first one every single time. It was like a recurring TV show. I've watched a bunch of them. It really developed into a thing. Same characters, same programming.
+
+00:38:55.680 --> 00:38:57.260
+<v Resident 6>Oh, y'all know me.
+
+00:38:57.260 --> 00:39:04.120
+<v Zoe Chace>There was this one guy who discovered he had a real talent for going on long rants. Everyone would applaud afterwards.
+
+00:39:04.120 --> 00:39:06.230
+<v Resident 7>Can you speak Chinese?
+
+00:39:06.230 --> 00:39:07.790
+<v Resident 7>[LAUGHTER]
+
+00:39:07.790 --> 00:39:13.010
+<v Resident 7>You've gotta learn it fast because the hole you're in is so deep, you're almost there.
+
+00:39:13.010 --> 00:39:28.070
+<v Zoe Chace>This woman, Paula, starts live-streaming every meeting and heckling. That's her laughing there. She always wears red and red lipstick. And you know who else started showing up? Deb's neighbor, Tamara, the dentist.
+
+00:39:28.070 --> 00:39:52.070
+<v Tamara Bauer>I tried to come up here and be nice. I'm over it. You guys, you just don't earn it. Deb, I've said over and over again, you're my neighbor. Your husband reminded me when he came up and talked to me the other day that we're not friends. OK? I never claimed we were friends. I said, we were neighbors. I wanted to be neighborly. What you're doing is not what we want.
+
+00:39:52.070 --> 00:40:06.150
+<v Zoe Chace>She told me the whole story. Deb's husband was out mowing their lawn, and she went out to her mailbox. She says she waved. She says he glared. She heard his lawn mower shut off. He asked for her to cross the street, to his side.
+
+00:40:06.150 --> 00:40:22.710
+<v Tamara Bauer>Your husband told me we would get 50% off on our taxes. We don't care if we pay 50% less for this kind of project. We'll keep paying those taxes to not have this project. We've told you over and over again, this is not what we want.
+
+00:40:22.710 --> 00:40:24.470
+<v Tamara Bauer>[APPLAUSE, CHEERING]
+
+00:40:24.470 --> 00:40:28.410
+<v Tamara Bauer>I was also accused of putting your family at risk.
+
+00:40:28.410 --> 00:40:32.270
+<v Zoe Chace>She's talking about this one meeting where she mentioned where Deb lived.
+
+00:40:32.270 --> 00:40:48.350
+<v Tamara Bauer>Listen, I had to stand up here for months, and I could not speak unless I announced my address. I made a comment that we were neighbors. So I think your husband felt I put your family at risk. I never wanted to do that. And that's not my intent. If anyone put your family at risk, it's you.
+
+00:40:48.350 --> 00:40:49.390
+<v Tamara Bauer>[APPLAUSE]
+
+00:40:49.390 --> 00:41:02.250
+<v Tamara Bauer>So I don't want your children attacked and ridiculed at school. But think about their friends. Think about their friends' parents.
+
+00:41:02.250 --> 00:41:04.720
+<v Tamara Bauer>[APPLAUSE]
+
+00:41:04.720 --> 00:41:24.720
+<v Deb Stuart>I remember one of the early meetings where there was a lot of anger. I heard a group of people speaking, and they were talking. And they had clearly just met at that meeting. It was very early on. And they were talking about, hey, maybe we could meet up. Maybe we could go to the bar. Maybe we could hang out. Maybe we could talk about these things.
+
+00:41:24.720 --> 00:41:44.560
+<v Zoe Chace>Nobody was asking Deb to go to a bar. In fact, one of the things that was uniting them all was how mad they were at her and all this. There was this whole community developing. They had hats and shirts, new friends. Deb found herself suddenly on the other side of this town she felt very much a part of, alone.
+
+00:41:44.560 --> 00:42:28.250
+<v Deb Stuart>It was a very dark place because I did not see a path of where I would not be the enemy of this issue. And that was when my husband, one night, found me in our garage just bawling. And I just don't think I can-- I don't want my kids to see me like this. And that's when he said, you need to start talking to somebody. I can't help you the way I want to. And I can't keep seeing you like this. You have to start talking to someone on how to manage this. And that was when I really started talking to a therapist, started talking to other city managers.
+
+00:42:28.250 --> 00:42:56.290
+<v Zoe Chace>Other city managers were also having a hard time, all over the state. She would see them on Zoom calls all the time. They were struggling. They didn't look well, she says. They didn't look like themselves. And she found something out in those calls that was really surprising. Some other cities and townships in Michigan had passed moratoriums on data centers or other regulations that seemed to Deb like, wait, isn't that illegal? How did you do that?
+
+00:42:56.290 --> 00:43:10.410
+<v Deb Stuart>And so I reached out to them, and they said, we don't have any utility hookup. We don't have any high transmission lines. We're not going to get a data center. But this made our people happy to put it in. This will never be tested.
+
+00:43:10.410 --> 00:43:12.110
+<v Zoe Chace>Well, it's like a fake, kind of.
+
+00:43:12.110 --> 00:43:20.130
+<v Deb Stuart>Well, I mean, it's in their ordinance. But they'll never get sued because they'll never have a request.
+
+00:43:20.130 --> 00:43:27.790
+<v Zoe Chace>They pass something to appease people, not because it was actually addressing anything real.
+
+00:43:27.790 --> 00:43:28.290
+<v Deb Stuart>Exactly.
+
+00:43:28.250 --> 00:43:44.690
+<v Zoe Chace>She talked to five townships at least, she says, who've done that. What these other city council members wanted, Deb says, was just to keep their jobs. And she says she's heard of other city councils with a different strategy to end the angry meetings.
+
+00:43:44.690 --> 00:43:55.490
+<v Deb Stuart>To do a moratorium or do something that's not legal and to get sued, to be able to tell their public that we had no choice.
+
+00:43:55.490 --> 00:43:56.490
+<v Zoe Chace>Oof.
+
+00:43:56.490 --> 00:43:59.800
+<v Deb Stuart>That is a strategy that some communities in Michigan are taking.
+
+00:43:59.800 --> 00:44:03.900
+<v Zoe Chace>It's just like, let me show you how little power I have.
+
+00:44:03.900 --> 00:44:12.140
+<v Deb Stuart>Right. And I think the frustration that we have in our seats is, you think we have more control than we do.
+
+00:44:12.140 --> 00:44:15.220
+<v Zoe Chace>That doesn't even feel good, because then who's in control?
+
+00:44:15.220 --> 00:44:21.540
+<v Deb Stuart>I know.
+
+00:44:21.540 --> 00:44:44.740
+<v Zoe Chace>As it became clear that they were going to move forward with some version of the ordinance, people were so upset they started gathering signatures to repeal it, and also signatures to recall every public official associated with it. Lawn signs bloomed all over the place. "No data centers in Mason," but also in Howell, in Solon, in Wixom, in Macomb.
+
+00:44:44.740 --> 00:45:09.150
+<v Zoe Chace>In Mason, three former mayors came out of retirement to run for city council in the upcoming election. The idea was replace anyone who seemed to be siding with the current mayor that the data center development could possibly be positive for the city. Replace them with people who promise to do everything they could to stop it. And a new city council would probably lead to a new city manager. That was kind of a campaign promise.
+
+00:45:09.150 --> 00:45:15.430
+<v Deb Stuart>When the signs went up about firing me, we actually drove our kids by them because we wanted to be with them when they saw them.
+
+00:45:15.430 --> 00:45:17.550
+<v Zoe Chace>Her kids were 11 and 15.
+
+00:45:17.550 --> 00:45:49.390
+<v Deb Stuart>We had had a conversation earlier on about the fact that we didn't want to shelter them from things. We wanted them to hear them from us. So if something came up at a meeting, we wanted to talk to them about it so they didn't hear from friends. They didn't hear from other people. And so when the signs went up, my husband immediately was like, I'm going to take our son by there. And they had a conversation about it. And in true form of a teenage boy, he's like, that's not the best straight sign. And it wasn't that well-written. Like, those are the things he thinks about.
+
+00:45:49.390 --> 00:45:50.530
+<v Zoe Chace>He's critiquing it.
+
+00:45:50.530 --> 00:46:18.750
+<v Deb Stuart>He was critiquing the sign. And so there is an emotional toll. I mean, we've had threats made and different things like that. And so that's been probably the biggest impact on my family, is just being more aware of, we need to be careful. We need to make sure that we understand that there are people that are really passionate about this issue and--
+
+00:46:18.750 --> 00:46:19.430
+<v Zoe Chace>And are mad at you.
+
+00:46:19.430 --> 00:46:35.030
+<v Deb Stuart>--and really mad, and view my role as the face of the issue here locally. I mean, if someone comes to public comment and really thinks we can stop AI in our roles, we're not in a realistic world, right?
+
+00:46:35.030 --> 00:46:44.570
+<v Zoe Chace>Right. It means people are putting their AI anxieties on you. And that is really intense to absorb that because people are really freaked out, I think.
+
+00:46:44.570 --> 00:47:22.400
+<v Deb Stuart>Yeah, I do think what people don't understand about those meetings, even people that watch them from home, is that when you are up, and you are spending two hours hearing comments and raised voices and anger directed at you, it is very difficult to get back to normal life. There is no way to not absorb that. I mean, it's rare that I go to bed before 3 o'clock in the morning after a meeting because I can't calm down from the energy in the room.
+
+00:47:22.400 --> 00:47:46.040
+<v Zoe Chace>The ordinance that she hoped to get in place before some data center actually tried to come to town, it was never implemented. The opponents had gathered enough signatures to repeal it if it passed. So the city council was like, fine, that's what you want? They voted it down themselves.
+
+00:47:46.040 --> 00:48:08.810
+<v Zoe Chace>A couple weeks after we talked, it was election night-- election night everywhere. I was in Mason at the anti-data center crew election night watch party at a bar called City Limits, on the outskirts of town, obviously. And election results start to come in. And across the country, politicians associated with data centers are losing, like Texas Governor Greg Abbott.
+
+00:48:08.810 --> 00:48:09.770
+<v Resident 8>Abbott's out.
+
+00:48:09.770 --> 00:48:11.170
+<v Resident 8>[GASPING]
+
+00:48:11.170 --> 00:48:11.750
+<v Resident 9>Criminal.
+
+00:48:11.750 --> 00:48:13.210
+<v Resident 10>Is he going to move to Mason now?
+
+00:48:13.210 --> 00:48:21.610
+<v Zoe Chace>Is he going to move to Mason now? someone asks. Around 9:00 PM, the results for Mason City Council are posted.
+
+00:48:21.610 --> 00:48:23.610
+<v Zoe Chace>[CHEERING, APPLAUSE]
+
+00:48:23.610 --> 00:48:28.850
+<v Hairdresser>Oh, my god. Get in here, give your favorite hairdresser a hug.
+
+00:48:28.850 --> 00:48:44.690
+<v Zoe Chace>The anti-data center forces have won-- a decisive mandate. All three former mayors won seats. And one city council member was recalled and replaced. All these women, crying and back-slapping each other. Someone hugs me.
+
+00:48:44.690 --> 00:48:48.750
+<v Zoe Chace>Oh, well, I'm not celebrating. I'm a reporter.
+
+00:48:48.750 --> 00:48:49.250
+<v Hairdresser>I know.
+
+00:48:49.090 --> 00:48:50.190
+<v Zoe Chace>But how are you feeling?
+
+00:48:50.190 --> 00:48:54.930
+<v Hairdresser>I'm incredible. I am just-- this is incredible.
+
+00:48:54.930 --> 00:49:16.570
+<v Zoe Chace>I have never been to an election night watch party that wasn't partisan. Republicans and Democrats are embracing, crying over the results. All these people banded together to work on the local election and the recalls. Tamara the dentist is hopping around, thrilled. She introduces me to one of the liberals in town, a hairdresser. Here's Tamara.
+
+00:49:16.570 --> 00:49:21.630
+<v Tamara Bauer>I told her, I said, I was one of those crazy people in the boat Trump parades.
+
+00:49:21.630 --> 00:49:27.130
+<v Hairdresser>Yeah. Oh, yeah. Oh, yeah. I mean, you're my dentist, and I know how you think.
+
+00:49:27.130 --> 00:49:37.890
+<v Zoe Chace>Do you think that what happened tonight is going to actually change things? Like, that it could stop a data center, these election results?
+
+00:49:37.890 --> 00:49:45.150
+<v Hairdresser>It is going to be very unpopular for me to say no, isn't it? At our small, little level, probably not.
+
+00:49:45.150 --> 00:49:47.370
+<v Zoe Chace>If they want to be here, they'll figure out a way to be here.
+
+00:49:47.370 --> 00:49:50.140
+<v Hairdresser>Without a doubt. They probably already have.
+
+00:49:50.140 --> 00:50:08.060
+<v Zoe Chace>I'm not sure they have yet. Just two weeks after the election, something surprising happened just down the road from Mason. A new data center proposal popped up, a $10 billion investment. It would generate something like $54 million in tax revenue every year for that town.
+
+00:50:08.060 --> 00:50:36.940
+<v Zoe Chace>The public meetings about that project went the way these sorts of meetings have been going and featured some of the same people, like Emerson, the guy who shouted, "do you speak Chinese?" Anyway, the developer just pulled out. Said there was too much community opposition to the project. It didn't make sense to move forward. They were excited to work on "non-data center developments there." It's a quote. It's a victory for the Lilliputians, for little people trying to stop the big blob.
+
+00:50:36.940 --> 00:51:21.910
+<v Zoe Chace>There is now talk about a statewide moratorium in Michigan-- Texas also, may be other states. All that could have a real impact. Shortly after the election, Dario Amodei, who wrote the big blob paper, his little company, Anthropic, went public at a valuation of around $1.5 trillion. But in their disclosure documents to investors, they mention a few risks facing their business-- one, that their technology might kill us all. Another is people like Tamara in Mason who are slowing down the buildout of the data centers. Then, again, it seems important to note, Anthropic has committed at least half a trillion dollars to the compute buildout over the next few years.
+
+00:51:21.910 --> 00:51:23.010
+<v Paula>Come on, Tamara.
+
+00:51:23.010 --> 00:51:24.550
+<v Paula>[LAUGHTER]
+
+00:51:24.550 --> 00:51:26.230
+<v Paula>We gotta pick up Sharon--
+
+00:51:26.230 --> 00:51:38.590
+<v Zoe Chace>Late on election night, Tamara invited me into the car with Paula, the livestreaming activist. Paula's mom's there, too. They want to drive by the mayor's house and honk.
+
+00:51:38.590 --> 00:51:41.350
+<v Paula>She's got her props in here. Oh, what is this?
+
+00:51:41.350 --> 00:51:41.850
+<v Zoe Chace>Whoa.
+
+00:51:41.710 --> 00:51:44.790
+<v Paula>The shofar. Do you want me to blow it? Oh, we got to blow the shofar.
+
+00:51:44.790 --> 00:51:46.430
+<v Mom>Oh, do it.
+
+00:51:46.430 --> 00:51:48.890
+<v Zoe Chace>Wow. Wait, why do you have the shofar?
+
+00:51:48.890 --> 00:51:52.030
+<v Paula>Because it's in-- Mom, I'll let you explain. Do you--
+
+00:51:52.030 --> 00:51:52.530
+<v Mom>No.
+
+00:51:52.270 --> 00:51:59.530
+<v Paula>In the Old Testament, before they would go to war-- it summons the Holy Spirit. It's in the Bible. It's called the shofar.
+
+00:51:59.530 --> 00:52:00.070
+<v Zoe Chace>Yep.
+
+00:52:00.070 --> 00:52:04.790
+<v Paula>So that's why I'm going, God, don't take my house away from me.
+
+00:52:04.790 --> 00:52:08.030
+<v Paula>[SHOFAR TOOTING]
+
+00:52:08.030 --> 00:52:10.630
+<v Paula>Shofar! Hallelujah!
+
+00:52:10.630 --> 00:52:12.030
+<v Paula>[LAUGHTER]
+
+00:52:12.030 --> 00:52:13.910
+<v Paula>[AC/DC, "THUNDERSTRUCK"]
+
+00:52:13.910 --> 00:52:30.350
+<v Zoe Chace>It's hard to hear the honking over the AC/DC. In California, it's like they plan to die next week, Tamara says. In Michigan, we want to keep living. But honestly, do any of us know where this is really going?
+
+00:52:30.350 --> 00:52:36.830
+<v Ac>(SINGING) I was caught in the middle of a railroad track
+
+00:52:36.830 --> 00:53:22.840
+<v Ac>["OLDEST OAK AT BROOKSIDE" BY JOHN K. SAMSON]
+
+00:53:22.840 --> 00:53:44.410
+<v Zoe Chace>Well, our program today was produced by me and David Kestenbaum. It was also edited by David, along with Ira Glass. The people who put together today's show include Mike Comite, Emmanuel Dzotsi, Adriene Lilly, Seth Lind, Stowe Nelson, Ruthie Petitto, Nadia Reiman, Ryan Rumery, Ruby Schwartz, Christopher Swetala, Marisa Robertson-Textor, Julie Whitaker, and Diane Wu.
+
+00:53:44.410 --> 00:54:07.490
+<v Zoe Chace>Our managing editor is Sarah Abdurrahman. Our executive editor is Emanuele Berry. Special thanks to Jon Droscha, Pam Oliver, Jerry Schaffer, Jon Vercher, Charlene Hyde, Russ Jennings, Amy Loverich, Marjorie Steele, Sarah Mills, Erik Nordman, Jessica Maksimov, Maria Flora, Jasmine Sun, Casey Newton, Sruthi Pinnamaneni, Kelefa Sanneh, and Nancy Updike.
+
+00:54:07.490 --> 00:54:31.730
+<v Zoe Chace>Kevin Roose's book, The AGI Chronicles-- The Inside Story of the Race to Create an Artificial Superintelligence, is available now. Thanks to all of our This American Life Partners, who pitch in to help us continue making the show. Join and you'll listen ad-free. Unlock dozens of exclusive bonus episodes and more perks. Sign up at thisamericanlife.org/lifepartners.
+
+00:54:31.730 --> 00:54:50.650
+<v Zoe Chace>This American Life is delivered to public radio stations by PRX, the Public Radio Exchange. Thanks, as always, to our program's co-founder, Mr. Torey Malatia. He sent us this holiday card, uncharacteristically sweet, almost a little sycophantic. I was like, Torey, where did this come from?
+
+00:54:50.650 --> 00:54:54.650
+<v Kevin Roose>I found it in a trash can outside the OpenAI headquarters.
+
+00:54:54.650 --> 00:55:00.050
+<v Zoe Chace>I'm Zoe Chace. We're back next week with more stories of This American Life.
+
+00:55:00.050 --> 00:55:05.050
+<v Zoe Chace>["OLDEST OAK AT BROOKSIDE" BY JOHN K. SAMSON]
