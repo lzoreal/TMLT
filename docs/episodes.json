@@ -9028,5 +9028,15 @@
     "description": "The secret plan to create a godlike superintelligence lands in a small town in southern Michigan.",
     "image": "https://www.thisamericanlife.org/sites/default/files/styles/landscape/public/episodes/images/tal-903-bigblobofcompute-jeffhinchee.jpg?itok=BNJMNV0q",
     "resolved_audio": "https://www.thisamericanlife.org/sites/default/files/audio/upload/archive/903.mp3"
+  },
+  "904": {
+    "title": "904: There’s a Word for That",
+    "audio": "https://www.thisamericanlife.org/sites/default/files/audio/upload/promos/904.mp3",
+    "archive": "https://www.thisamericanlife.org/sites/default/files/audio/upload/archive/904.mp3",
+    "url": "https://www.thisamericanlife.org/904/theres-a-word-for-that",
+    "pubDate": "2026-12-11T11:43:00-05:00",
+    "description": "One word can make all the difference, especially when it means exactly what you’re trying to say.",
+    "image": "https://www.thisamericanlife.org/sites/default/files/styles/large_portrait/public/episodes/images/tal-904-thereawordforthat-daniedrankwalter.jpg?itok=Gx8Nwq8H",
+    "resolved_audio": "https://www.thisamericanlife.org/sites/default/files/audio/upload/archive/904.mp3"
   }
 }

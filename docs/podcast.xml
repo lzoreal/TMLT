@@ -40,6 +40,30 @@ type="application/rss+xml"/>
 
 <item>
 
+<title>904: There’s a Word for That</title>
+
+<link>https://www.thisamericanlife.org/904/theres-a-word-for-that</link>
+
+<guid isPermaLink="true">https://www.thisamericanlife.org/904/theres-a-word-for-that</guid>
+
+<description>One word can make all the difference, especially when it means exactly what you’re trying to say.</description>
+
+<itunes:image href="https://www.thisamericanlife.org/sites/default/files/styles/large_portrait/public/episodes/images/tal-904-thereawordforthat-daniedrankwalter.jpg?itok=Gx8Nwq8H"/>
+
+<podcast:image href="https://www.thisamericanlife.org/sites/default/files/styles/large_portrait/public/episodes/images/tal-904-thereawordforthat-daniedrankwalter.jpg?itok=Gx8Nwq8H"/>
+
+<pubDate>Fri, 11 Dec 2026 11:43:00 -0500</pubDate>
+
+<enclosure
+url="https://www.thisamericanlife.org/sites/default/files/audio/upload/archive/904.mp3"
+type="audio/mpeg"/>
+
+
+</item>
+
+
+<item>
+
 <title>903: The Big Blob of Compute</title>
 
 <link>https://www.thisamericanlife.org/903/the-big-blob-of-compute</link>
