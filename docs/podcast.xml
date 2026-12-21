@@ -60,6 +60,10 @@ type="audio/mpeg"/>
 
 
 <podcast:transcript
+url="https://lzoreal.github.io/TMLT/timings/904.json"
+type="application/json"
+language="en"/>
+<podcast:transcript
 url="https://lzoreal.github.io/TMLT/transcripts/904.vtt"
 type="text/vtt"
 language="en"/>
